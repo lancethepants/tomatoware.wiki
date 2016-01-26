@@ -27,3 +27,5 @@ distccd \
 --allow 192.168.1.0/24
 ```
 You may need to give the full path to `distccd` if it's not in your PATH, and adjust the `--allow` for your local network.
+
+On the router, edit `/mmc/etc/distcc/hosts`, removing `127.0.0.1` with the IP address of your PC.
