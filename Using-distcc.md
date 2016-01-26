@@ -20,6 +20,7 @@ make toolchain
 ```
 Adjust `config.mk` if you want mipsel. `make toolchain` will build just the toolchain instead of building all of tomatoware.
 
+
 You will also need to install distcc from your distribution, or compile it yourself.
 Once you have it installed, start the distccd daemon while passing it the PATH of the tomatoware cross-toolchains.
 
@@ -33,7 +34,8 @@ You may need to give the full path to `distccd` if it's not in your PATH, and ad
 ### Router
 On the router, edit `/mmc/etc/distcc/hosts`, replacing `127.0.0.1` with the IP address of your PC.
 
-Now your set.
+
+Now you're set.
 
 On the router configure the sources as you usually would.
 ```
