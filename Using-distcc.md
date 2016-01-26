@@ -18,3 +18,4 @@ make toolchain
 ```
 Adjust `config.mk` if you want mipsel. `make toolchain` will build just the toolchain instead of building all of tomatoware.
 
+You'll also need to install distcc from your distribution, or compile it yourself.
