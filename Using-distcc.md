@@ -1,6 +1,6 @@
 # Overview
 
-Tomatoware's native development environment simplifies creating binaries for arm & mipsel routers. It does this by sacrificing speed with sheer simplicity.
+Tomatoware's native development environment simplifies creating compiling for arm & mipsel routers. It accomplishes this by sacrificing **speed** for **sheer simplicity**. This article 
 
 ## Native Compilation
 
