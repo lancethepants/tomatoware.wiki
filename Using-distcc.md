@@ -1,4 +1,4 @@
-# Overview - Native Compilation - Pros & Cons
+# Native Compilation - Pros & Cons
 
 Tomatoware's native development environment simplifies creating binaries for arm & mipsel routers.
 
