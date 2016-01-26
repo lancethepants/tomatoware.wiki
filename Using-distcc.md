@@ -26,4 +26,4 @@ PATH=/opt/tomatoware/arm-soft-mmc/usr/bin/:/opt/tomatoware/mipsel-soft-mmc/usr/b
 distccd \
 --allow 192.168.1.0/24
 ```
-You may need to give the full path to distccd if it's not in your PATH, and adjust the `--allow` for your local network.
+You may need to give the full path to `distccd` if it's not in your PATH, and adjust the `--allow` for your local network.
