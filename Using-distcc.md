@@ -7,4 +7,4 @@ Running `./configure --prefix=/mmc` on the router is a lot easier than cross-com
 The biggest drawback of native compilation however, is that you are limited to the speed of the router's cpu.  ARM routers have made this process much more bearable since they are **so** much faster.  Most ARM routers are dual-core, so you can _almost_ double the compilation speed running `make -j2`. It's conceivable future routers will even have more cores. However, there still is no comparing an ARM cpu to a workstation x86/x86_64 cpu.
 
 ### Solution
-Using an application called `distcc` it is possible to offload the actual compilation over a network connection to a more powerful desktop CPU. There is a little setup involved, so we're trading some of tomatoware's simplicity to take advantage of using a faster processor for compilation.
+Using an application called `distcc` it is possible to offload the actual compilation over a network connection to a more powerful desktop CPU. There is a little setup involved, so this trades some of tomatoware's simplicity to take advantage of using a faster processor for compilation.
