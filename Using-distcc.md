@@ -19,7 +19,7 @@ make toolchain
 Adjust `config.mk` if you want mipsel. `make toolchain` will build just the toolchain instead of building all of tomatoware.
 
 You will also need to install distcc from your distribution, or compile it yourself.
-Once you have it, start the distccd daemon while passing it the PATH our the tomatoware cross-toolchains.
+Once you have it installed, start the distccd daemon while passing it the PATH of the tomatoware cross-toolchains.
 
 ```
 PATH=/opt/tomatoware/arm-soft-mmc/usr/bin/:/opt/tomatoware/mipsel-soft-mmc/usr/bin/:$PATH \
