@@ -10,7 +10,7 @@ The biggest drawback of native compilation however, is that you are limited to t
 Using an application called `distcc` it is possible to offload the actual compilation over a network connection to a more powerful desktop CPU. There is a little setup involved, so this trades some of tomatoware's simplicity to take advantage of using a faster processor for compilation.
 
 
-## Setup
+# Setup
 
 ### PC
 You will need Tomatoware's cross-compilation toolchain on your desktop machine.
