@@ -2,7 +2,7 @@
 
 Tomatoware's native development environment simplifies creating binaries for arm & mipsel routers. It does this by sacrificing speed with sheer simplicity.
 
-# Native Compilation
+## Native Compilation
 
 ### Pros
 Running `./configure --prefix=/mmc` on the router is a lot easier than cross-compiling, especially when the application you want to compile has other dependencies.  Additionally, many application may requires patches or tricks to be cross-compiled, or may not support being cross-compiled at all. Native compilation removes **many** obstacles when compared to cross-compilation. Overall the process itself is less stressful and much easier to accomplish when it can be done in a native environment.
