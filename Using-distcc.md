@@ -47,7 +47,6 @@ Then compile.
 
 ARM:
 ```
-time \
 make \
 -j4 \
 CC="distcc arm-linux-gcc" \
@@ -56,7 +55,6 @@ CXX="distcc arm-linux-g++"
 
 Mipsel:
 ```
-time \
 make \
 -j4 \
 CC="distcc mipsel-linux-gcc" \
