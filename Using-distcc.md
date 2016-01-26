@@ -28,4 +28,33 @@ distccd \
 ```
 You may need to give the full path to `distccd` if it's not in your PATH, and adjust the `--allow` for your local network.
 
-On the router, edit `/mmc/etc/distcc/hosts`, removing `127.0.0.1` with the IP address of your PC.
+On the router, edit `/mmc/etc/distcc/hosts`, replacing `127.0.0.1` with the IP address of your PC.
+
+Now your set.
+
+On the router configure the sources as you usually would.
+```
+./configure --prefix=/mmc
+```
+
+Then compile.
+
+ARM
+```
+time \
+make \
+-j4 \
+CC="distcc arm-linux-gcc" \
+CXX="distcc arm-linux-g++"
+```
+
+Mipsel
+```
+time \
+make \
+-j4 \
+CC="distcc mipsel-linux-gcc" \
+CXX="distcc mipsel-linux-g++"
+```
+
+Adjust the `-j` option with the number for cores/threads your PC has.
