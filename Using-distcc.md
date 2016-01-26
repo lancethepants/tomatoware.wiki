@@ -51,7 +51,7 @@ On the router configure the sources as you usually would.
 
 Then compile.
 
-ARM:
+**ARM:**
 ```
 make \
 -j4 \
@@ -59,7 +59,7 @@ CC="distcc arm-linux-gcc" \
 CXX="distcc arm-linux-g++"
 ```
 
-Mipsel:
+**Mipsel:**
 ```
 make \
 -j4 \
