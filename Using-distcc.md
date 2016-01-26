@@ -19,9 +19,11 @@ make toolchain
 Adjust `config.mk` if you want mipsel. `make toolchain` will build just the toolchain instead of building all of tomatoware.
 
 You will also need to install distcc from your distribution, or compile it yourself.
+Once you have it, start the distccd daemon while passing it the PATH our the tomatoware cross-toolchains.
 
 ```
 PATH=/opt/tomatoware/arm-soft-mmc/usr/bin/:/opt/tomatoware/mipsel-soft-mmc/usr/bin/:$PATH \
 distccd \
 --allow 192.168.1.0/24
 ```
+You may need to give the full path to distccd if it's not in your PATH, and adjust the `--allow` for your local network.
